@@ -1,20 +1,16 @@
 ## Dellanio Alencar
 
-Software engineering leader and corporate architect working on applied AI. I build systems for banks, hospitals, health insurers, and financial and accounting platforms.
-
-I have led Corporate Architecture and Software Factory teams, setting technical standards, evolving critical systems, and introducing new technologies. My background includes international projects in English with Huawei and in Spanish with hospitals in Ecuador and Uruguay.
+I lead engineering teams and enterprise initiatives centered on critical systems. Through Corporate Architecture and Software Factory leadership, I set technical standards, guide modernization efforts, and align architecture decisions with execution across multidisciplinary teams.
 
 My current focus is putting software engineering and AI together: connecting language models, data, tools, and automation in ways that are useful, safe, and maintainable in production.
 
 ### Core focus areas
 
-- Applied AI and LLMs: integrating language and multimodal models (OpenAI APIs and other providers) with prompt and context engineering, structured outputs, function calling, model routing, and trade-offs across quality, cost, and latency.
-- Agents and automation: multi-agent orchestration, tool use (including MCP), memory management, and workflow automation with human-in-the-loop oversight and clear autonomy boundaries.
-- RAG and semantic search: document ingestion and chunking, embeddings, vector databases, hybrid search, and reranking to ground responses in business data.
-- AI quality, security, and operations: offline and online evaluation with golden datasets, observability, tracing, prompt-injection defense, PII protection, and guardrails in production.
-- Software architecture and system design: distributed systems, event-driven and microservices architectures, API design, data modeling, caching, concurrency, idempotency, fault tolerance, backpressure, scalability, and consistency trade-offs.
-- Cloud and delivery: AWS, Oracle Cloud, Huawei Cloud, CI/CD pipelines, and automated testing.
-- Technical leadership: leading multidisciplinary teams, mentoring engineers, and aligning architecture with business goals.
+- Applied AI and LLMs: language and multimodal models, prompt and context engineering, structured outputs, function calling, model routing, and cost, quality, and latency trade-offs.
+- Agents and RAG: multi-agent orchestration, tool use (including MCP), memory, human-in-the-loop workflows, chunking, embeddings, vector databases, hybrid search, and reranking.
+- AI quality and security: offline and online evaluation with golden datasets, observability, tracing, prompt-injection defense, PII protection, and guardrails.
+- Software architecture and system design: distributed, event-driven, and microservices systems, API design, data modeling, caching, concurrency, idempotency, fault tolerance, backpressure, scalability, and consistency trade-offs.
+- Cloud, delivery, and leadership: AWS, Oracle Cloud, Huawei Cloud, CI/CD, automated testing, mentoring, and aligning teams around business goals.
 
 Portfolio: [portfolio.dellanio.com](https://portfolio.dellanio.com/)
 
