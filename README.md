@@ -1,5 +1,3 @@
-![calendário de contribuições](metrics.plugin.isocalendar.fullyear.svg)
-
 ## Dellanio Alencar
 
 Software engineering leader and corporate architect working on applied AI. I build systems for banks, hospitals, health insurers, and financial and accounting platforms.
@@ -29,3 +27,5 @@ Portfolio: [portfolio.dellanio.com](https://portfolio.dellanio.com/)
 ## Skills
 
 ![skills](https://skillicons.dev/icons?i=ts,js,python,react,nodejs,nextjs,docker,postgres,git,github,linux,aws,figma,threejs,rust,java,cs)
+
+![calendário de contribuições](metrics.plugin.isocalendar.fullyear.svg)
