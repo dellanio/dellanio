@@ -8,15 +8,15 @@ My current focus is putting software engineering and AI together: connecting lan
 
 ### Core focus areas
 
-- Applied AI and LLMs: integrating models via LangChain, OpenAI APIs, and Amazon Bedrock, with attention to prompt and context engineering, model limits, quality, cost, and latency.
-- Agents and automation: connecting AI to tools, APIs, and workflows with human oversight and clear autonomy boundaries.
-- RAG and semantic search: using embeddings and retrieval to ground models in business documents and context.
-- AI quality and operations: evaluation, observability, traceability, privacy, and guardrails to keep applications reliable.
-- Software architecture: building and maintaining scalable systems with Java, Spring Boot, React, Angular, APIs, Kafka, RabbitMQ, and ActiveMQ.
+- Applied AI and LLMs: integrating language and multimodal models (OpenAI APIs and other providers) with prompt and context engineering, structured outputs, function calling, model routing, and trade-offs across quality, cost, and latency.
+- Agents and automation: multi-agent orchestration, tool use (including MCP), memory management, and workflow automation with human-in-the-loop oversight and clear autonomy boundaries.
+- RAG and semantic search: document ingestion and chunking, embeddings, vector databases, hybrid search, and reranking to ground responses in business data.
+- AI quality, security, and operations: offline and online evaluation with golden datasets, observability, tracing, prompt-injection defense, PII protection, and guardrails in production.
+- Software architecture and system design: distributed systems, event-driven and microservices architectures, API design, data modeling, caching, concurrency, idempotency, fault tolerance, backpressure, scalability, and consistency trade-offs.
 - Cloud and delivery: AWS, Oracle Cloud, Huawei Cloud, CI/CD pipelines, and automated testing.
 - Technical leadership: leading multidisciplinary teams, mentoring engineers, and aligning architecture with business goals.
 
-Side catalog: [ilovegithub.dellanio.com](https://ilovegithub.dellanio.com)
+Portfolio: [portfolio.dellanio.com](https://portfolio.dellanio.com/)
 
 ## GitHub stats
 
@@ -26,4 +26,4 @@ Side catalog: [ilovegithub.dellanio.com](https://ilovegithub.dellanio.com)
 
 ## Skills
 
-![skills](https://skillicons.dev/icons?i=ts,js,python,react,nodejs,nextjs,docker,postgres,git,github,linux,aws,figma,threejs,rust)
+![skills](https://skillicons.dev/icons?i=ts,js,python,react,nodejs,nextjs,docker,postgres,git,github,linux,aws,figma,threejs,rust,java,cs)
